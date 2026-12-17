@@ -31,6 +31,7 @@ Different tools rely on different iOS mechanics and habit philosophies:
 - **[ScreenZen](https://www.screenzen.co/)** — Adds customizable wait timers, daily open quotas, and streak tracking before opening distracting apps.
 - **[Jomo](https://jomo.so/)** — Rule-heavy scheduling and condition-based blocking for users who want granular recurring rules.
 - **[Brick](https://getbrick.app/)** — Combines Screen Time app blocking with a physical NFC hardware device you tap to unlock restricted apps.
+- **[Focus Sprint](https://zhukovskyi.space/apps/focus-sprint/)** ([App Store](https://apps.apple.com/app/id6830184503)) — Focus timer with short sprints (5 to 50 minutes) and a soft app shield built on Apple Screen Time (`FamilyControls`). Apps you pick show a calm "Not now" screen only while a sprint runs; you can still get through with a deliberate second step. No account required; free plan shields 3 apps, with optional subscription or one-time lifetime Premium for unlimited apps.
 
 ## Side-by-Side Comparison
 
@@ -42,6 +43,7 @@ Different tools rely on different iOS mechanics and habit philosophies:
 | **one sec** | Apple Shortcuts automations | Openable; pause on launch | Optional re-interventions | Optional |
 | **Opal** | Native Screen Time | Active during scheduled/focus sessions | Session / schedule duration | Yes |
 | **Brick** | Native Screen Time + NFC puck | Blocked while "Bricked" | Until physical tap | Yes |
+| **[Focus Sprint](https://zhukovskyi.space/apps/focus-sprint/)** | Native Screen Time (`FamilyControls`) | Shielded only during a focus sprint | Sprint length (5–50 min) | No |
 
 ## Apple Screen Time Developer Resources
 
