@@ -31,6 +31,7 @@ Different tools rely on different iOS mechanics and habit philosophies:
 - **[ScreenZen](https://www.screenzen.co/)** — Adds customizable wait timers, daily open quotas, and streak tracking before opening distracting apps.
 - **[Jomo](https://jomo.so/)** — Rule-heavy scheduling and condition-based blocking for users who want granular recurring rules.
 - **[Brick](https://getbrick.app/)** — Combines Screen Time app blocking with a physical NFC hardware device you tap to unlock restricted apps.
+- **[ScreenBuddy](https://www.screenbuddyapp.com)** - ScreenBuddy is an iPhone app that locks the distracting apps you choose. To open one, you wait out a 25-second countdown, then decide if you still want to scroll. You also set one daily limit for all of them. It's paid, with a 3-day free trial. It uses Apple's Screen Time. (Disclosure: I'm the developer.)
 
 ## Side-by-Side Comparison
 
