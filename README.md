@@ -31,6 +31,7 @@ Different tools rely on different iOS mechanics and habit philosophies:
 - **[ScreenZen](https://www.screenzen.co/)** — Adds customizable wait timers, daily open quotas, and streak tracking before opening distracting apps.
 - **[Jomo](https://jomo.so/)** — Rule-heavy scheduling and condition-based blocking for users who want granular recurring rules.
 - **[Brick](https://getbrick.app/)** — Combines Screen Time app blocking with a physical NFC hardware device you tap to unlock restricted apps.
+- **[PurposeGate](https://purposegate.com)** ([App Store](https://apps.apple.com/us/app/purposegate-focus-gates/id6835617173)) — Uses Apple Screen Time (`FamilyControls`) to shield the apps you pick during the hours you set. Opening one shows a short pause and the question "what did you mean to do?"; you can unlock it for a few minutes, and each unlock makes the next pause longer. Gates start and end on schedule even when the app is closed. iOS 17+; free plan, with optional monthly or annual Pro.
 
 ## Side-by-Side Comparison
 
