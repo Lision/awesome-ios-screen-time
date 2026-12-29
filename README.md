@@ -31,6 +31,7 @@ Different tools rely on different iOS mechanics and habit philosophies:
 - **[ScreenZen](https://www.screenzen.co/)** — Adds customizable wait timers, daily open quotas, and streak tracking before opening distracting apps.
 - **[Jomo](https://jomo.so/)** — Rule-heavy scheduling and condition-based blocking for users who want granular recurring rules.
 - **[Brick](https://getbrick.app/)** — Combines Screen Time app blocking with a physical NFC hardware device you tap to unlock restricted apps.
+- **[NoMo](https://nomoinc.co/)** ([App Store](https://apps.apple.com/app/id6755971896)) — Study timer that blocks chosen apps with Apple Screen Time while a session runs, plus one free weekly schedule. Sessions earn coins for a small island village with pets. Website blocking and more schedules are in the optional Premium.
 
 ## Side-by-Side Comparison
 
@@ -41,6 +42,7 @@ Different tools rely on different iOS mechanics and habit philosophies:
 | **[Hood](https://hood.lision.dev/)** | Native Screen Time (`FamilyControls`) | Locked (shield) or Blocked (hidden) | 15–60 min dial + early end via Live Activity | No |
 | **one sec** | Apple Shortcuts automations | Openable; pause on launch | Optional re-interventions | Optional |
 | **Opal** | Native Screen Time | Active during scheduled/focus sessions | Session / schedule duration | Yes |
+| **NoMo** | Native Screen Time | Open outside sessions and the weekly schedule | Session length / schedule duration | No (starts without an email address) |
 | **Brick** | Native Screen Time + NFC puck | Blocked while "Bricked" | Until physical tap | Yes |
 
 ## Apple Screen Time Developer Resources
